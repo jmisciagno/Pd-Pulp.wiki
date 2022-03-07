@@ -1,7 +1,7 @@
 ### Table of Contents
 * [Getting Started](#getting-started)
  * [Download](#download)
- * [Pd Pulp vs. Pd Pulp FX](#pd-pulp-vs-pd-pulp-fx)
+ * [Pd Pulp Instrument vs. Pd Pulp FX](#pd-pulp-vs-pd-pulp-fx)
  * [Installation](#installation)
  * [Pd Pulp Patch Library](#pd-pulp-patch-library)
 * [Building a Pd Pulp patch](#building-a-pd-pulp-patch)
